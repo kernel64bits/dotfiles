@@ -8,6 +8,7 @@ Personal dotfiles managed with [chezmoi](https://www.chezmoi.io/).
 |---|---|---|
 | `Brewfile` | `~/Brewfile` | Homebrew packages, casks, and Mac App Store apps |
 | `dot_config/starship.toml` | `~/.config/starship.toml` | Starship prompt — catppuccin mocha theme |
+| `dot_config/herdr/config.toml` | `~/.config/herdr/config.toml` | herdr keybindings (prefix `ctrl+a`) |
 | `dot_zshrc` | `~/.zshrc` | Zsh config |
 
 ## Bootstrap a new Mac

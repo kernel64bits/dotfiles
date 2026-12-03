@@ -1,0 +1,12 @@
+onboarding = false
+
+[keys]
+prefix = "ctrl+a"
+split_vertical = "prefix+\\"
+split_horizontal = "prefix+minus"
+close_pane = "prefix+x"
+new_tab = "prefix+c"
+zoom = "prefix+z"
+detach = "prefix+d"
+next_tab = "cmd+shift+right"
+previous_tab = "cmd+shift+left"
