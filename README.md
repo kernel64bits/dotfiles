@@ -28,10 +28,6 @@ The script will:
 
 ## After bootstrap
 
-### iTerm2
-- Preferences > Profiles > Text > Font → **JetBrainsMono Nerd Font**
-- Preferences > Profiles > Terminal > Report Terminal Type → `xterm-256color`
-
 ## Day-to-day chezmoi usage
 
 ```bash

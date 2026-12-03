@@ -30,6 +30,4 @@ echo "Installing Homebrew packages..."
 brew bundle --file="$HOME/Brewfile"
 
 echo ""
-echo "Done! Next steps:"
-echo "  1. Open iTerm2 > Preferences > Profiles > Text > Font: JetBrainsMono Nerd Font"
-echo "  2. Open iTerm2 > Preferences > Profiles > Terminal > Report Terminal Type: xterm-256color"
+echo "Done!"
