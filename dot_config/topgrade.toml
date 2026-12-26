@@ -1,0 +1,2 @@
+# Skip macOS system updates (softwareupdate) and container image upgrades; everything else still runs.
+disable = ["system", "containers"]

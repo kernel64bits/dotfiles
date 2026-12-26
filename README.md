@@ -9,6 +9,7 @@ Personal dotfiles managed with [chezmoi](https://www.chezmoi.io/).
 | `Brewfile` | `~/Brewfile` | Homebrew packages, casks, and Mac App Store apps |
 | `dot_config/starship.toml` | `~/.config/starship.toml` | Starship prompt — catppuccin mocha theme |
 | `dot_config/herdr/config.toml` | `~/.config/herdr/config.toml` | herdr keybindings (prefix `ctrl+a`) |
+| `dot_config/topgrade.toml` | `~/.config/topgrade.toml` | topgrade config (skips macOS system updates) |
 | `dot_zshrc` | `~/.zshrc` | Zsh config |
 
 ## Bootstrap a new Mac
@@ -48,4 +49,5 @@ chezmoi edit ~/.zshrc
 |---|---|
 | [chezmoi](https://www.chezmoi.io/) | Dotfile manager |
 | [Starship](https://starship.rs) | Cross-shell prompt with catppuccin mocha theme |
+| [topgrade](https://github.com/topgrade-rs/topgrade) | Upgrades everything at once (Homebrew, Mac App Store, language toolchains, …; macOS updates and containers are skipped) — run `topgrade` |
 | [JetBrainsMono Nerd Font](https://www.nerdfonts.com/) | Font with icons for starship |

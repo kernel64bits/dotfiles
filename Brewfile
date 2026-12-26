@@ -7,6 +7,8 @@ brew 'go'
 brew 'chezmoi'
 brew 'starship'
 brew 'herdr'
+brew 'tailscale'
+brew 'topgrade'
 
 cask 'ghostty'
 cask 'claude'
