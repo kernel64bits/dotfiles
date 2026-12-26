@@ -25,6 +25,16 @@ sourceDir = "$DOTFILES_DIR"
 EOF
 chezmoi apply
 
+# ── Oh My Zsh + plugins (KEEP_ZSHRC keeps the chezmoi-managed ~/.zshrc) ────────
+if [ ! -d "$HOME/.oh-my-zsh" ]; then
+  echo "Installing Oh My Zsh..."
+  RUNZSH=no KEEP_ZSHRC=yes CHSH=no sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+fi
+ZSH_PLUGIN_DIR="${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-autosuggestions"
+if [ ! -d "$ZSH_PLUGIN_DIR" ]; then
+  git clone --depth 1 https://github.com/zsh-users/zsh-autosuggestions "$ZSH_PLUGIN_DIR"
+fi
+
 # ── Homebrew packages ──────────────────────────────────────────────────────────
 echo "Installing Homebrew packages..."
 brew bundle --file="$HOME/Brewfile"

@@ -1,3 +1,9 @@
 export PATH="/Library/TeX/texbin:$PATH"
 
+# Oh My Zsh (prompt is handled by starship, so no oh-my-zsh theme)
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME=""
+plugins=(zsh-autosuggestions brew chezmoi docker colored-man-pages extract)
+source "$ZSH/oh-my-zsh.sh"
+
 eval "$(starship init zsh)"
